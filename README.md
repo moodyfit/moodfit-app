@@ -16,26 +16,23 @@ npm ci
 
 ## 실행
 
-에뮬레이터와 폰 중 하나를 고릅니다. 지금은 `.env` 없이 실행됩니다.
+이 앱 전용 개발 앱(dev build)으로 실행합니다. Expo Go로는 열리지 않습니다. 지금은 `.env` 없이 실행됩니다.
 
 ### Android 에뮬레이터
 
 1. [Expo 설정 안내](https://docs.expo.dev/workflow/android-studio-emulator/)대로 Android Studio를 설치하고 `ANDROID_HOME`과 PATH를 설정합니다. `adb --version`이 나오면 됩니다
 2. Android Studio의 Device Manager에서 API 35 기기를 만들고 ▶로 켭니다
-3. `npm run android`를 실행합니다. Expo Go가 없으면 설치할지 물어봅니다
+3. `npm run android`를 실행합니다. 앱을 빌드해 에뮬레이터에 설치하고 엽니다. 첫 빌드는 오래 걸립니다
+4. 다음부터는 `npm start`만 실행하고 에뮬레이터의 무드핏 앱을 엽니다. 네이티브 패키지가 바뀌었을 때만 3을 다시 합니다
 
 ### Android 폰
 
-1. Play 스토어에서 Expo Go를 설치합니다
-2. 폰과 컴퓨터를 같은 와이파이에 연결합니다
-3. `npm start`를 실행하고, Expo Go로 터미널의 QR 코드를 찍습니다
+1. 폰의 개발자 옵션에서 USB 디버깅을 켜고 컴퓨터에 연결합니다. `adb devices`에 폰이 보이면 됩니다
+2. `npm run android`를 실행합니다
 
 ### 아이폰
 
-1. App Store에서 Expo Go를 설치합니다
-2. Expo 계정으로 Expo Go에 로그인하고, 컴퓨터에서도 `npx expo login`으로 같은 계정에 로그인합니다
-3. 폰과 컴퓨터를 같은 와이파이에 연결합니다
-4. `npm start`를 실행하고, 아이폰 카메라로 터미널의 QR 코드를 찍습니다
+Mac에 Xcode를 설치한 뒤 `npm run ios`로 시뮬레이터에 설치합니다. 실제 아이폰 설치 방법은 정해지지 않았습니다.
 
 홈 화면과 하단 탭 5개가 뜨면 됩니다. 챗봇은 아이콘만 보이고, 화면에는 아직 제목만 있습니다.
 
