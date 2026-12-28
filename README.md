@@ -1,4 +1,4 @@
-# moodfit-rn
+# moodfit-app
 
 무드핏 앱 (React Native · Expo)
 
@@ -9,8 +9,8 @@ Expo SDK 58 · expo-router · NativeWind 4(Tailwind 3) · TypeScript
 Node 22.13 이상(22.x)이 필요합니다. VS Code 확장은 Prettier와 ESLint를 권장합니다.
 
 ```bash
-git clone https://github.com/moodyfit/moodfit-rn.git
-cd moodfit-rn
+git clone https://github.com/moodyfit/moodfit-app.git
+cd moodfit-app
 npm ci
 ```
 
